@@ -107,11 +107,6 @@ A self-improving, 24/7 crypto trading platform (ccxt/Binance) orchestrating 8 LL
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=3&width=100%25" width="100%"/>
 
-## 🎓 Education
-
-**IIT Bhilai** — B.Tech. in Data Science and Artificial Intelligence
-Expected Graduation: 2028 &nbsp;|&nbsp; CGPA: **8.97 / 10**
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=3&width=100%25" width="100%"/>
 
 ## 🛠️ Tech Stack
