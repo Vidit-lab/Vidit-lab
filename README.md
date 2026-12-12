@@ -127,6 +127,14 @@ A self-improving, 24/7 crypto trading platform (ccxt/Binance) orchestrating 8 LL
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=3&width=100%25" width="100%"/>
 
+## 📊 3D Contribution Graph
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Animated 3D contribution graph" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=3&width=100%25" width="100%"/>
+
 <div align="center">
 
 ## 📫 Let's Connect
