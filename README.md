@@ -126,28 +126,3 @@ A self-improving, 24/7 crypto trading platform (ccxt/Binance) orchestrating 8 LL
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=3&width=100%25" width="100%"/>
-
-## 📊 3D Contribution Graph
-
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Animated 3D contribution graph" />
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=3&width=100%25" width="100%"/>
-
-<div align="center">
-
-## 📫 Let's Connect
-
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0221)](mailto:viditshrimali2006@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0221)](https://www.linkedin.com/in/vidit-shrimali-71a26331a)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1E90FF?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0d0221)](https://codeforces.com/profile/vidit_shrimali)
-[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white&labelColor=0d0221)](https://medium.com/@viditshrimali2006)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0d0221)](https://x.com/vidit_shrimali)
-
-<br/>
-
-<br/> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=4000&pause=1500&color=00FFF9&center=true&vCenter=true&width=500&lines=Carpe+diem!;Let's+build+something+great+together." alt="Footer typing"/> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=twinkling" width="100%"/>
-
-
-</div>
