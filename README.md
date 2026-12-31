@@ -22,6 +22,21 @@
 
 </div>
 
+## 🧠 About Me
+
+```yaml
+engineer:
+  name: "Vidit Shrimali"
+  role: "AI Engineer & Competitive Programmer"
+  focus: ["Machine Learning", "Multi-Agent Systems", "Real-world Deployment"]
+  philosophy: "Bottom-up tinkering > Top-down theories"
+  currently: "B.Tech in Data Science & AI @ IIT Bhilai (CGPA: 8.97/10)"
+```
+
+I build AI systems that leave the lab and actually ship — from a computer-vision pipeline deployed across 54 government health centres, to multi-agent voice systems making real outbound calls, to autonomous trading agents running 24/7. I compete on Codeforces to stay sharp on algorithms, and apply the same rigor to production ML.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=3&width=100%25" width="100%"/>
+
 ## 🌍 Open Source Contributions
 
 I fix production problems in AI infrastructure: agent harnesses, model serving, inference routing, budget accounting and observability. The work spans 11 projects, including vLLM's semantic-router and AIBrix, LiteLLM, KServe, AG-UI and Hugging Face's smolagents.
@@ -60,21 +75,6 @@ I fix production problems in AI infrastructure: agent harnesses, model serving, 
 | [skpro #1123](https://github.com/sktime/skpro/pull/1123) | CI and docs | The Uniform distribution's formulas are documented |
 
 </details>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=3&width=100%25" width="100%"/>
-
-## 🧠 About Me
-
-```yaml
-engineer:
-  name: "Vidit Shrimali"
-  role: "AI Engineer & Competitive Programmer"
-  focus: ["Machine Learning", "Multi-Agent Systems", "Real-world Deployment"]
-  philosophy: "Bottom-up tinkering > Top-down theories"
-  currently: "B.Tech in Data Science & AI @ IIT Bhilai (CGPA: 8.97/10)"
-```
-
-I build AI systems that leave the lab and actually ship — from a computer-vision pipeline deployed across 54 government health centres, to multi-agent voice systems making real outbound calls, to autonomous trading agents running 24/7. I compete on Codeforces to stay sharp on algorithms, and apply the same rigor to production ML.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=3&width=100%25" width="100%"/>
 
