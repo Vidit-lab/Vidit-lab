@@ -41,10 +41,10 @@ I build AI systems that leave the lab and actually ship — from a computer-visi
 
 I fix production problems in AI infrastructure: agent harnesses, model serving, inference routing, budget accounting and observability. The work spans 12 projects, including vLLM's semantic-router and AIBrix, NVIDIA's NemoClaw, LiteLLM, KServe, AG-UI and Hugging Face's smolagents.
 
-**26 contributions:** 23 merged PRs · 2 co-authored · 1 credited fix
+**27 contributions:** 24 merged PRs · 2 co-authored · 1 credited fix
 
 <details>
-<summary><b>View all 26 contributions</b></summary>
+<summary><b>View all 27 contributions</b></summary>
 <br/>
 
 | PR | Broad area | Why it matters in production |
@@ -56,6 +56,7 @@ I fix production problems in AI infrastructure: agent harnesses, model serving, 
 | **Microsoft** · [apm #7976](https://github.com/microsoft/apm/pull/7976) | Harness engineering | An unsafe hook path is skipped and named instead of crashing the tool |
 | **Microsoft** · [apm #7977](https://github.com/microsoft/apm/pull/7977) | Harness engineering | Install and CI audit agree on upgraded repositories |
 | **Perplexity AI** · [SPACE #3713](https://github.com/perplexityai/SPACE/pull/3713) (credited) | Harness engineering | Completed sandbox restores are no longer rejected or downloaded again |
+| **NVIDIA** · [NemoClaw #15549](https://github.com/NVIDIA/NemoClaw/pull/15549) | Harness engineering | A dropped terminal session no longer kills a deployment before its state is saved |
 | **NVIDIA** · [NemoClaw #15550](https://github.com/NVIDIA/NemoClaw/pull/15550) | Harness engineering | A deleted sandbox is recreated on the next apply instead of blocking the whole deployment |
 | **NVIDIA** · [NemoClaw #15554](https://github.com/NVIDIA/NemoClaw/pull/15554) | Harness engineering | Removing a CPU or memory limit takes effect instead of being silently ignored |
 | **vLLM** · [aibrix #3799](https://github.com/vllm-project/aibrix/pull/3799) | Model serving | A missing permission no longer fails every Kubernetes batch job |
