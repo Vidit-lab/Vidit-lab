@@ -39,43 +39,44 @@ I build AI systems that leave the lab and actually ship — from a computer-visi
 
 ## 🌍 Open Source Contributions
 
-I fix production problems in AI infrastructure: agent harnesses, model serving, inference routing, budget accounting and observability. The work spans 12 projects, including vLLM's semantic-router and AIBrix, NVIDIA's NemoClaw, LiteLLM, KServe, AG-UI and Hugging Face's smolagents.
+I fix production problems in AI infrastructure: agent harnesses, model serving, inference routing, budget accounting and observability. The work spans 13 projects, including vLLM's semantic-router and AIBrix, NVIDIA's NemoClaw, LiteLLM, KServe, AG-UI and Hugging Face's smolagents.
 
-**27 contributions:** 24 merged PRs · 2 co-authored · 1 credited fix
+**28 contributions:** 25 merged PRs · 2 co-authored · 1 credited fix
 
 <details>
-<summary><b>View all 27 contributions</b></summary>
+<summary><b>View all 28 contributions</b></summary>
 <br/>
 
-| PR | Broad area | Why it matters in production |
+| PR and title | Broad area | Why it matters in production |
 |---|---|---|
-| **AG-UI Protocol** · [ag-ui #3715](https://github.com/ag-ui-protocol/ag-ui/pull/3715) | Harness engineering | A deliberately stopped agent run ends as cancelled instead of as an error |
-| **AG-UI Protocol** · [ag-ui #3716](https://github.com/ag-ui-protocol/ag-ui/pull/3716) | Harness engineering | Failed agent runs report an error instead of appearing successful |
-| **AG-UI Protocol** · [ag-ui #3719](https://github.com/ag-ui-protocol/ag-ui/pull/3719) | Harness engineering | Tool calls stay attached to the right message, with no phantom empty messages |
-| **AG-UI Protocol** · [ag-ui #3720](https://github.com/ag-ui-protocol/ag-ui/pull/3720) | Harness engineering | UI-only messages no longer block human-approval resumes |
-| **Microsoft** · [apm #7976](https://github.com/microsoft/apm/pull/7976) | Harness engineering | An unsafe hook path is skipped and named instead of crashing the tool |
-| **Microsoft** · [apm #7977](https://github.com/microsoft/apm/pull/7977) | Harness engineering | Install and CI audit agree on upgraded repositories |
-| **Perplexity AI** · [SPACE #3713](https://github.com/perplexityai/SPACE/pull/3713) (credited) | Harness engineering | Completed sandbox restores are no longer rejected or downloaded again |
-| **NVIDIA** · [NemoClaw #15549](https://github.com/NVIDIA/NemoClaw/pull/15549) | Harness engineering | A dropped terminal session no longer kills a deployment before its state is saved |
-| **NVIDIA** · [NemoClaw #15550](https://github.com/NVIDIA/NemoClaw/pull/15550) | Harness engineering | A deleted sandbox is recreated on the next apply instead of blocking the whole deployment |
-| **NVIDIA** · [NemoClaw #15554](https://github.com/NVIDIA/NemoClaw/pull/15554) | Harness engineering | Removing a CPU or memory limit takes effect instead of being silently ignored |
-| **vLLM** · [aibrix #3799](https://github.com/vllm-project/aibrix/pull/3799) | Model serving | A missing permission no longer fails every Kubernetes batch job |
-| **vLLM** · [aibrix #3801](https://github.com/vllm-project/aibrix/pull/3801) | Model serving | Batch workers can read their input and write their output |
-| **vLLM** · [aibrix #3802](https://github.com/vllm-project/aibrix/pull/3802) | Model serving | Batch jobs can finish instead of running without output files |
-| **KServe** · [kserve #6804](https://github.com/kserve/kserve/pull/6804) | Model serving | Clients get the real error status, so retries work on 503 and 504 |
-| **vLLM** · [vllm-omni #12672](https://github.com/vllm-project/vllm-omni/pull/12672) | Model serving | VAE tile memory profiling works on Apple Silicon instead of crashing |
-| **vLLM** · [semantic-router #8436](https://github.com/vllm-project/semantic-router/pull/8436) | Inference routing | Streamed Gemini parallel tool calls all arrive instead of failing the turn |
-| **vLLM** · [semantic-router #8438](https://github.com/vllm-project/semantic-router/pull/8438) | Inference routing | A reused request ID can't overwrite another tenant's cached answer |
-| **vLLM** · [semantic-router #8439](https://github.com/vllm-project/semantic-router/pull/8439) | Inference routing | Expired cache entries free memory and are evicted before live ones |
-| **BerriAI** · [litellm #59710](https://github.com/BerriAI/litellm/pull/59710) (co-author) | Inference routing | Concurrency limit changes apply without a proxy restart |
-| **vLLM** · [semantic-router #9342](https://github.com/vllm-project/semantic-router/pull/9342) | Budget accounting | Token budgets count the provider's actual input tokens, not estimates |
-| **BerriAI** · [litellm #59719](https://github.com/BerriAI/litellm/pull/59719) (co-author) | Budget accounting | Fallback output is charged to the right budget after a client hangs up |
-| **Hugging Face** · [smolagents #3403](https://github.com/huggingface/smolagents/pull/3403) | Budget accounting | Streamed token usage is no longer multiplied by the number of chunks |
-| **vLLM** · [semantic-router #8435](https://github.com/vllm-project/semantic-router/pull/8435) | Observability | Bad metrics settings are rejected at load instead of crashing the router |
-| **vLLM** · [aibrix #3933](https://github.com/vllm-project/aibrix/pull/3933) | Observability | Less log noise on the routing hot path, and no user IDs in logs |
-| **llm-d** · [llm-d-router #4740](https://github.com/llm-d/llm-d-router/pull/4740) | Observability | Tests catch accidental renaming of a telemetry attribute |
-| **vLLM** · [semantic-router #10143](https://github.com/vllm-project/semantic-router/pull/10143) | CI and docs | CI skips expensive setup when no check is needed |
-| **sktime** · [skpro #1123](https://github.com/sktime/skpro/pull/1123) | CI and docs | The Uniform distribution's formulas are documented |
+| **AG-UI Protocol** · [ag-ui #3715](https://github.com/ag-ui-protocol/ag-ui/pull/3715)<br/><sub>fix(adk-js): finish aborted runs as cancelled in default subagents="off" mode</sub> | Harness engineering | A deliberately stopped agent run ends as cancelled instead of as an error |
+| **AG-UI Protocol** · [ag-ui #3716](https://github.com/ag-ui-protocol/ag-ui/pull/3716)<br/><sub>fix(claude-agent-sdk): emit RUN&#95;ERROR on is&#95;error results in nativeChildRecovery</sub> | Harness engineering | Failed agent runs report an error instead of appearing successful |
+| **AG-UI Protocol** · [ag-ui #3719](https://github.com/ag-ui-protocol/ag-ui/pull/3719)<br/><sub>fix(adk-js): preserve streamed assistant message id across aggregate and tool-call parts</sub> | Harness engineering | Tool calls stay attached to the right message, with no phantom empty messages |
+| **AG-UI Protocol** · [ag-ui #3720](https://github.com/ag-ui-protocol/ag-ui/pull/3720)<br/><sub>fix(adk-js): exclude unpersisted activity messages from unseen input checks</sub> | Harness engineering | UI-only messages no longer block human-approval resumes |
+| **Microsoft** · [apm #7976](https://github.com/microsoft/apm/pull/7976)<br/><sub>fix(install): skip traversing hook set-aside paths and strip Windows drive (#7886)</sub> | Harness engineering | An unsafe hook path is skipped and named instead of crashing the tool |
+| **Microsoft** · [apm #7977](https://github.com/microsoft/apm/pull/7977)<br/><sub>fix(hooks): share canonical+legacy recorded check in adoption&#95;pattern (#7884)</sub> | Harness engineering | Install and CI audit agree on upgraded repositories |
+| **Perplexity AI** · [SPACE #3713](https://github.com/perplexityai/SPACE/pull/3713) (credited)<br/><sub>&#91;space&#93; seal a streamed btrfs restore from its own durable record</sub> | Harness engineering | Completed sandbox restores are no longer rejected or downloaded again |
+| **NVIDIA** · [NemoClaw #15549](https://github.com/NVIDIA/NemoClaw/pull/15549)<br/><sub>fix(cli): let a closed terminal interrupt an apply instead of losing its state</sub> | Harness engineering | A dropped terminal session no longer kills a deployment before its state is saved |
+| **NVIDIA** · [NemoClaw #15550](https://github.com/NVIDIA/NemoClaw/pull/15550)<br/><sub>fix(fabric-provider): recreate a sandbox deleted outside NemoClaw with its agent</sub> | Harness engineering | A deleted sandbox is recreated on the next apply instead of blocking the whole deployment |
+| **NVIDIA** · [NemoClaw #15554](https://github.com/NVIDIA/NemoClaw/pull/15554)<br/><sub>fix(openshell-provider): clear a sandbox's cpu and memory limits when omitted</sub> | Harness engineering | Removing a CPU or memory limit takes effect instead of being silently ignored |
+| **vLLM** · [aibrix #3799](https://github.com/vllm-project/aibrix/pull/3799)<br/><sub>&#91;Bug&#93; Grant the metadata service get on jobs/status for K8sJobRuntime</sub> | Model serving | A missing permission no longer fails every Kubernetes batch job |
+| **vLLM** · [aibrix #3801](https://github.com/vllm-project/aibrix/pull/3801)<br/><sub>&#91;Bug&#93; Initialize batch storage and metastore in the batch worker</sub> | Model serving | Batch workers can read their input and write their output |
+| **vLLM** · [aibrix #3802](https://github.com/vllm-project/aibrix/pull/3802)<br/><sub>&#91;Bug&#93; Read prepared output file IDs from the metastore in the batch worker</sub> | Model serving | Batch jobs can finish instead of running without output files |
+| **KServe** · [kserve #6804](https://github.com/kserve/kserve/pull/6804)<br/><sub>fix(python): return the predictor's error status from a transformer</sub> | Model serving | Clients get the real error status, so retries work on 503 and 504 |
+| **vLLM** · [vllm-omni #12672](https://github.com/vllm-project/vllm-omni/pull/12672)<br/><sub>&#91;Bugfix&#93;&#91;Diffusion&#93; Fix eager VAE tile memory profiling on MPS</sub> | Model serving | VAE tile memory profiling works on Apple Silicon instead of crashing |
+| **vLLM** · [semantic-router #8436](https://github.com/vllm-project/semantic-router/pull/8436)<br/><sub>&#91;Bug&#93; Keep every Gemini parallel tool call in Chat streams</sub> | Inference routing | Streamed Gemini parallel tool calls all arrive instead of failing the turn |
+| **vLLM** · [semantic-router #8438](https://github.com/vllm-project/semantic-router/pull/8438)<br/><sub>&#91;Bug&#93; Stop Qdrant semantic cache writes from replacing other partitions' entries</sub> | Inference routing | A reused request ID can't overwrite another tenant's cached answer |
+| **vLLM** · [semantic-router #8439](https://github.com/vllm-project/semantic-router/pull/8439)<br/><sub>&#91;Bug&#93; Reclaim expired in-memory exact cache entries and evict them first</sub> | Inference routing | Expired cache entries free memory and are evicted before live ones |
+| **BerriAI** · [litellm #59710](https://github.com/BerriAI/litellm/pull/59710) (co-author)<br/><sub>fix(router): apply an updated max&#95;parallel&#95;requests without a restart</sub> | Inference routing | Concurrency limit changes apply without a proxy restart |
+| **PicadoLabs** · [ai-model-router #140](https://github.com/PicadoLabs/ai-model-router/pull/140)<br/><sub>fix(router): hydrate Thompson Sampling posteriors on startup and use atomic DB updates</sub> | Inference routing | Learned model preferences survive restarts and are no longer overwritten by other workers |
+| **vLLM** · [semantic-router #9342](https://github.com/vllm-project/semantic-router/pull/9342)<br/><sub>&#91;Bug&#93; Settle token budgets with the provider's prompt tokens</sub> | Budget accounting | Token budgets count the provider's actual input tokens, not estimates |
+| **BerriAI** · [litellm #59719](https://github.com/BerriAI/litellm/pull/59719) (co-author)<br/><sub>fix(router): bill the served fallback when a client hangs up after a mid-stream fallback</sub> | Budget accounting | Fallback output is charged to the right budget after a client hangs up |
+| **Hugging Face** · [smolagents #3403](https://github.com/huggingface/smolagents/pull/3403)<br/><sub>Report streamed token usage once per request in API models</sub> | Budget accounting | Streamed token usage is no longer multiplied by the number of chunks |
+| **vLLM** · [semantic-router #8435](https://github.com/vllm-project/semantic-router/pull/8435)<br/><sub>&#91;Bug&#93; Validate observability settings and honor the caller's trace sampling decision</sub> | Observability | Bad metrics settings are rejected at load instead of crashing the router |
+| **vLLM** · [aibrix #3933](https://github.com/vllm-project/aibrix/pull/3933)<br/><sub>&#91;Perf&#93; vtc-basic: gate routine per-pod logs at V(4) and drop user IDs from logs</sub> | Observability | Less log noise on the routing hot path, and no user IDs in logs |
+| **llm-d** · [llm-d-router #4740](https://github.com/llm-d/llm-d-router/pull/4740)<br/><sub>test(semconv): remove llm&#95;d&#95;test.go and cover target&#95;endpoints</sub> | Observability | Tests catch accidental renaming of a telemetry attribute |
+| **vLLM** · [semantic-router #10143](https://github.com/vllm-project/semantic-router/pull/10143)<br/><sub>&#91;CI/Build&#93; Defer Go setup in Dequeue Report until a stale-base check is needed</sub> | CI and docs | CI skips expensive setup when no check is needed |
+| **sktime** · [skpro #1123](https://github.com/sktime/skpro/pull/1123)<br/><sub>&#91;DOC&#93; Add formula docs for &#96;Uniform&#96; distribution</sub> | CI and docs | The Uniform distribution's formulas are documented |
 
 </details>
 
